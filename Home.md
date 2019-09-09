@@ -8,11 +8,19 @@ TODO: Breve descrição do jogo
 
 ### Illuminati
 
+#### Política - Rainha Elizabeth II
 #### Ambiente - Al Gore
-#### Tecnologia - Al Gore
-#### Tecnologia - Al Gore
-#### Tecnologia - Al Gore
-#### Tecnologia - Al Gore
+#### Tecnologia - Bill Gates
+#### Comércio - Jeff Bezos
+#### Guerra - Putin
+#### Indústria - Xi Jinping
+#### Cultura - Michael Jackson
+#### Religião - Papa Francisco
+#### Mídia/Informação - Silvio Santos
+#### Saúde - Obama
+#### Transporte - Optimus Prime
+#### Agropecuária - Joesley 
+
 
 ## Mecânicas
 ...
