@@ -5,8 +5,14 @@ TODO: Breve descrição do jogo
 ## História
 ...
 ## Personagens
-...
 
+### Illuminati
+
+#### Ambiente - Al Gore
+#### Tecnologia - Al Gore
+#### Tecnologia - Al Gore
+#### Tecnologia - Al Gore
+#### Tecnologia - Al Gore
 
 ## Mecânicas
 ...
