@@ -133,7 +133,7 @@
 2. População
 3. Conspiração
 
-# Grupo No Rest for the programmers
+# Grupo No Rest For The Programmers
 ## Integrantes
 * Alan Marques Sousa (mat. 18/0062026)
 * Brian Pina De Sá (mat. 19/0010967)
