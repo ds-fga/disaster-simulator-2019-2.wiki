@@ -57,9 +57,9 @@
 
 ### Prioridade de temas 
 
-*Ciencia
-*Graficos
-*Conselho Illuminati
+* Ciencia
+* Graficos
+* Conselho Illuminati
 
 ### Prioridade de temas (pelo menos 3)
 1. Tela inicial
