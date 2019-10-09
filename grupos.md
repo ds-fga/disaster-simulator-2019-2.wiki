@@ -10,9 +10,9 @@
 * Eduardo Afonso Dutra Silva (mat. 19/0012307)
 
 ### Prioridades:
-1)Conselho Illuminati
-2)População
-3)Conspirações
+* Conselho Illuminati
+* População
+* Conspirações
 
 
 ### Prioridade de temas (pelo menos 3)
