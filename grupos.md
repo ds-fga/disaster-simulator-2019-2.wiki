@@ -18,7 +18,7 @@
 
 * Eduarda Servidio Claudino (mat. 17/0161897)
 * Ugor Marcílio Brandão (mat. 17/0164357)
-* Daniel Gaudencio Vicacqua (mat. 19/0011831)
+* Daniel Gaudencio Vivacqua (mat. 19/0011831)
 * Roberto Gabriel Mangabeira Santana (mat. 19/0019620)
 * Eduardo Afonso Dutra Silva (mat. 19/0012307)
 
