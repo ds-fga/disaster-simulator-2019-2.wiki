@@ -67,7 +67,7 @@
 * Victor Hugo Carvalho (190038969)
 * Thiago Sampaio de Paiva (190020377)
 * Rodrigo Balbino Azevedo (190048221)
-* UNDEFINED
+* Arthur Heleno de Couto da Silva (180116746)
 * UNDEFINED (dps coloco)
 
 ### Prioridade de temas 
