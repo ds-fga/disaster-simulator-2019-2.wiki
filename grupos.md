@@ -46,7 +46,7 @@
 4. Conspiração
 
 
-## Grupo Anonimos Desconhecidos
+## Grupo Anonimos Conhecidos
 ### Integrantes
 
 * Victor Hugo Carvalho (190038969)
