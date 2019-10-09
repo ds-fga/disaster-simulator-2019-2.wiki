@@ -43,7 +43,7 @@
 * Conspirações
 
 
-# Lista de grupos
+
 
 ## Grupo Stardust Crusaders
 ### Integrantes
@@ -76,7 +76,7 @@
 * Graficos
 * Conselho Illuminati
 
-# Lista de grupos
+
 
 ## Grupo Clube dos 5
 ### Integrantes
