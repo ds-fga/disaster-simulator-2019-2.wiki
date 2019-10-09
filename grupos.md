@@ -91,6 +91,20 @@
 2. Conspiração
 3. População
 
+## Grupo: PRINFT
+### Integrantes
+* Rodolfo Cabral Neves(mat. 18/0011472)
+* Gian Medeiros Rosa (mat. 19/0055006)
+* Daniel Vinicius Ribeiro Alves (mat. 19/0026375)
+* Dafne Moretti Moreira (mat. 19/0026243)
+* Gustave Augusto Persijn (mat. 19/0046091)
+* Lorenzo Santos (mat. 19/0032821)
+
+### Prioridade de temas
+1. Conselho Illuminati
+2. Ciência
+3. Tela Inicial
+
 
 ### Prioridade de temas (pelo menos 3)
 1. Tela inicial
@@ -101,3 +115,4 @@
 6. Política
 7. Economia
 8. Ciência
+
