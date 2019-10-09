@@ -1,5 +1,18 @@
 # Lista de grupos
+## Grupo Illuminati Killers
 
+### Membros:
+
+1. Roberto Martins da Nóbrega mat: 14/0065547
+2. Caetano Santos Lúcio mat: 18/0144979
+3. Matheus Raphael Soares de Oliveira mat: 19/0058587
+
+### Lista de Prioridades:
+
+1. População
+2. Conspiração
+3. Gráficos
+4. Ciência
 
 
 ## Grupo RALVV
@@ -46,20 +59,6 @@
 2. Conselho Illuminati
 3. Gráficos
 4. Conspiração
-## Grupo Illuminati Killers
-
-### Membros:
-
-1. Roberto Martins da Nóbrega mat: 14/0065547
-2. Caetano Santos Lúcio mat: 18/0144979
-3. Matheus Raphael Soares de Oliveira mat: 19/0058587
-
-### Lista de Prioridades:
-
-1. População
-2. Conspiração
-3. Gráficos
-4. Ciência
 
 
 ## Grupo Anonimos Conhecidos
@@ -116,4 +115,21 @@
 6. Política
 7. Economia
 8. Ciência
+
+
+## Grupo TYPEDS
+
+### Membros:
+
+1. Danilo da Silva Rocha: 19/0042397
+2. Erick Melo Vidal de Oliveira: 19/0027355
+3. Gabriel Sabanai Trindade: 19/0028122
+4. Pedro Marcos Abreu Bernardo: 19/0036605
+5. Tiago Scherrer Tavares de Lyra: 19/0048549
+
+### Lista de Prioridades:
+
+1. Conselho illuminati
+2. População
+3. Conspiração
 
