@@ -9,9 +9,9 @@
 * Abner Filipe (mat. 19/0041871)
 
 ### Prioridade de temas
-1.Conselho Illuminati
-2.Conspirações
-3.Economia
+1. Conselho Illuminati
+2. Conspirações
+3. Economia
 
 ## Grupo Illumis
 ### Integrantes
