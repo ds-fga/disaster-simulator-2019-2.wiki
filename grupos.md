@@ -27,6 +27,20 @@
 * População
 * Conspirações
 
+## Grupo Anonimos Desconhecidos
+### Integrantes
+
+* Victor Hugo Carvalho (190038969)
+* Thiago Sampaio de Paiva (190020377)
+* Rodrigo Balbino Azevedo (190048221)
+* UNDEFINED
+* UNDEFINED (dps coloco)
+
+### Prioridade de temas 
+
+*Ciencia
+*Graficos
+*Conselho Illuminati
 
 ### Prioridade de temas (pelo menos 3)
 1. Tela inicial
