@@ -1,10 +1,19 @@
 # Lista de grupos
 
-## Grupo XYZ
+## Grupo Illumis
 ### Integrantes
-* Fulano (mat. 123456)
-* Fulana (mat. 123456)
-* ...
+
+* Eduarda Servidio Claudino (mat. 17/0161897)
+* Ugor Marcílio Brandão (mat. 17/0164357)
+* Daniel Gaudencio Vicacqua (mat. 19/0011831)
+* Roberto Gabriel Mangabeira Santana (mat. 19/0019620)
+* Eduardo Afonso Dutra Silva (mat. 19/0012307)
+
+### Prioridades:
+1)Conselho Illuminati
+2)População
+3)Conspirações
+
 
 ### Prioridade de temas (pelo menos 3)
 1. Tela inicial
