@@ -1,12 +1,12 @@
 # Lista de grupos
 
-##Grupo RALVV
-###Integrantes
-*Rafael Leão (mat. 19/0019158)
-*Vitor Lamego (mat. 19/0020903)
-*Lucas Pimentel (mat. 19/0016663)
-*Victor Lima (mat. 19/0044403)
-*Abner Filipe (mat. 19/0041871)
+## Grupo RALVV
+### Integrantes
+* Rafael Leão (mat. 19/0019158)
+* Vitor Lamego (mat. 19/0020903)
+* Lucas Pimentel (mat. 19/0016663)
+* Victor Lima (mat. 19/0044403)
+* Abner Filipe (mat. 19/0041871)
 
 ### Prioridade de temas
 1.Conselho Illuminati
