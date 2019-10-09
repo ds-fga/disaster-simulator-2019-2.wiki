@@ -27,6 +27,21 @@
 * População
 * Conspirações
 
+## Grupo No Rest for the programmers
+### Integrantes
+
+* Alan Marques Sousa (mat. 18/0062026)
+* Brian Pina De Sá (mat. 19/0010967)
+* Arthur Alves de Matos (mat. 19/0010495)
+* Victor Buendia Cruz de Alvim (mat. 19/0020601)
+* Enzo Govastki (mat. 19/0027266)
+* Ciro Costa de Araújo (mat. 19/0011611)
+* Samuel Furtado Ávila (mat. 19/0037806)
+
+### Prioridades:
+* Ciência
+* Conselho Illuminati
+* Economia
 
 # Lista de grupos
 
