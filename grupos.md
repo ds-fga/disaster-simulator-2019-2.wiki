@@ -66,7 +66,7 @@
 * Thiago Sampaio de Paiva (190020377)
 * Rodrigo Balbino Azevedo (190048221)
 * Arthur Heleno de Couto da Silva (180116746)
-* UNDEFINED (dps coloco)
+* Guilherme de Oliveira Mendes (180113496)
 
 ### Prioridade de temas 
 
