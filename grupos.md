@@ -6,13 +6,11 @@
 1. Roberto Martins da Nóbrega mat: 14/0065547
 2. Caetano Santos Lúcio mat: 18/0144979
 3. Matheus Raphael Soares de Oliveira mat: 19/0058587
+4. Matheus Martins mat: 18/0127845
 
 ### Lista de Prioridades:
 
 1. População
-2. Conspiração
-3. Gráficos
-4. Ciência
 
 
 ## Grupo RALVV
