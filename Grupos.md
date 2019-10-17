@@ -6,7 +6,8 @@
 1. Roberto Martins da Nóbrega mat: 14/0065547
 2. Caetano Santos Lúcio mat: 18/0144979
 3. Matheus Raphael Soares de Oliveira mat: 19/0058587
-4. Matheus Martins mat: 18/0127845
+4. Matheus Martins da Silva mat: 18/0127845
+5. Guilherme Botelho Dourado mat: 16/0123020
 
 ### Lista de Prioridades:
 
